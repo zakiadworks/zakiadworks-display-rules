@@ -11,11 +11,20 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Zakiadworks_Display_Rules_Renderer {
 
 	public static function register() {
-		$types = array_merge( array( 'widget', 'section', 'column', 'container' ), Zakiadworks_Display_Rules_Atomic::container_types() );
-		foreach ( array_unique( $types ) as $type ) {
-			add_filter( "elementor/frontend/{$type}/should_render", array( __CLASS__, 'should_render' ), 10, 2 );
-		}
+		add_action( 'elementor/frontend/before_render', array( __CLASS__, 'watch_type' ), 1 );
 		add_filter( 'elementor/element/is_dynamic_content', array( __CLASS__, 'is_dynamic_content' ), 10, 2 );
+	}
+
+	/**
+	 * Elementor names its "should render" filter after the element type, and every Atomic container
+	 * (grid, tabs, list, accordion and so on) has its own type. This runs just before that filter,
+	 * so any type is covered, including types added by later Elementor versions.
+	 */
+	public static function watch_type( $element ) {
+		$hook = 'elementor/frontend/' . $element->get_type() . '/should_render';
+		if ( false === has_filter( $hook, array( __CLASS__, 'should_render' ) ) ) {
+			add_filter( $hook, array( __CLASS__, 'should_render' ), 10, 2 );
+		}
 	}
 
 	/**

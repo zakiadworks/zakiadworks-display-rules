@@ -30,13 +30,6 @@ class Zakiadworks_Display_Rules_Atomic {
 			&& class_exists( String_Prop_Type::class );
 	}
 
-	/**
-	 * Atomic container types whose rendering can be skipped. Atomic widgets use the "widget" type.
-	 */
-	public static function container_types() {
-		return (array) apply_filters( 'zakiadworks_display_rules_atomic_container_types', array( 'e-div-block', 'e-flexbox' ) );
-	}
-
 	public static function add_props( $schema ) {
 		if ( ! is_array( $schema ) ) {
 			return $schema;

@@ -4,7 +4,7 @@ Tags: elementor, conditions, visibility, display conditions, conditional content
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,7 @@ Show or hide an Elementor element when a condition is met.
 
 The "Display Rules" panel appears in the Advanced tab for widgets, sections, columns and containers. For Elementor Atomic elements, it appears in the General tab. Tested with Elementor 4.4.
 
-Choose to show or hide an element when its condition is met. Conditions can use a custom field from the current post, login status, user role, URL parameter, current date and time, or day of the week. With Elementor Pro, conditions can also use any dynamic tag.
+Choose to show or hide an element when its condition is met. Conditions can use a custom field from the current post, login status, user role, URL parameter, current date and time, or day of the week. With Elementor Pro, conditions on classic elements can also use any dynamic tag. Dynamic tags are not available as a condition on Atomic elements.
 
 Compare values as text, number or date. Available comparisons include empty, equals, contains, list membership, less than, greater than and between.
 
@@ -65,7 +65,17 @@ No. It does not store or send visitor data, track visitors or make external requ
 
 Elements are always shown in the editor so you can edit them.
 
+== Screenshots ==
+
+1. The Display Rules panel in the Advanced tab. This heading is shown only to logged-in visitors.
+2. A date condition. This heading is shown only before the date in the Value field.
+3. The page as a logged-in visitor sees it.
+4. The same page for a visitor who is not logged in. The member price is not in the page.
+
 == Changelog ==
+
+= 0.1.1 =
+* Fixed: conditions had no effect on some Atomic elements, such as Grid, Tabs, List, Accordion and Background Video. Those elements were shown to every visitor. Please update if you use conditions on them.
 
 = 0.1.0 =
 * First version.

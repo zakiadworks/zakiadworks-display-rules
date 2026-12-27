@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       ZAKI AD WORKS Display Rules for Elementor
  * Description:       Show or hide any Elementor widget, section, column, container or Atomic element when a condition is met.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Requires Plugins:  elementor
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ZAKIADWORKS_DISPLAY_RULES_VERSION', '0.1.0' );
+define( 'ZAKIADWORKS_DISPLAY_RULES_VERSION', '0.1.1' );
 define( 'ZAKIADWORKS_DISPLAY_RULES_DIR', plugin_dir_path( __FILE__ ) );
 
 register_activation_hook(
