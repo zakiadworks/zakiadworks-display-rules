@@ -8,11 +8,24 @@ Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Show or hide any Elementor element when a condition is met. Works with classic widgets, containers and Atomic elements.
+Show or hide Elementor elements by login status, user role, date or custom field. Free visibility conditions for widgets, containers and Atomic.
 
 == Description ==
 
-Show or hide an Elementor element when a condition is met.
+Add display conditions to Elementor without Elementor Pro. Show or hide a widget, section, column, container or Atomic element when a condition is met.
+
+For example, you can:
+
+* show a member price only to logged-in visitors
+* hide a notice when a date has passed
+* show a section only to one user role
+* show a banner only on some days of the week
+* hide a heading when a custom field is empty
+* show a message only when the URL has a certain parameter
+
+[Guide, screenshots and a comparison with Dynamic Conditions](https://zakiadworks.github.io/zakiadworks-display-rules/)
+
+= How it works =
 
 The "Display Rules" panel appears in the Advanced tab for widgets, sections, columns and containers. For Elementor Atomic elements, it appears in the General tab. Tested with Elementor 4.4.
 
@@ -44,6 +57,14 @@ No. The free Elementor plugin is required. Elementor Pro is optional. Pro is nee
 = Does it work with Atomic elements? =
 
 Yes. The "Display Rules" panel appears in the General tab of Atomic elements. It was tested with Elementor 4.4.
+
+= Is it an alternative to Dynamic Conditions? =
+
+It can be, for simple conditions. It does not import Dynamic Conditions settings, so you set each condition again by hand. It cannot compare by month. See the [guide](https://zakiadworks.github.io/zakiadworks-display-rules/) for the differences and the steps to switch.
+
+= Can I combine two or more conditions with AND or OR? =
+
+Not in this version. Each element has one condition. Tell us on the support forum if you need this.
 
 = Is the hidden content still in the page source? =
 
